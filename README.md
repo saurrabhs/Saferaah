@@ -55,18 +55,35 @@
 
 ---
 
+## 🖼️ Frontend Overview
+
+This is a **fully functional frontend prototype** built with React + Vite. It uses realistic mock data to simulate the complete SafeRaah system — no backend required to run or demo.
+
+> The frontend is designed to be connected to a real ML prediction API. All data-fetching points are centralized in `src/utils/mockData.js` — swap mock data with real API calls when the backend is ready.
+
+**What's included in the frontend:**
+- Full multi-page SPA with React Router
+- Dark neon UI with Glassmorphism design system
+- Interactive Leaflet map with risk zone markers
+- Recharts-powered analytics with 4 chart types
+- Framer Motion animations and page transitions
+- Notification system with real-time alert simulation
+- Loading skeletons, toast notifications, responsive layout
+
+---
+
 ## 🏗️ System Architecture
 
 ```mermaid
 graph LR
-    A[🗂️ Accident Data\nNCRB Records] --> B
-    C[🌦️ Weather Data\nReal-time APIs] --> B
-    D[🚗 Traffic Data\nDensity Feeds] --> B
-    B[🧠 ML Engine\nXGBoost · Random Forest] --> E
-    E[⚡ Prediction API\nRisk Score · Time Window] --> F
+    A[Accident Data - NCRB] --> B
+    C[Weather Data - APIs] --> B
+    D[Traffic Data - Feeds] --> B
+    B[ML Engine - XGBoost + Random Forest] --> E
+    E[Prediction API - Risk Score + Time Window] --> F
     E --> G
-    F[📊 Frontend Dashboard\nMap · Charts · Analytics]
-    G[🚨 Alert System\nAuthorities · Actions]
+    F[Frontend Dashboard - Map + Charts + Analytics]
+    G[Alert System - Authorities + Actions]
 ```
 
 ---
